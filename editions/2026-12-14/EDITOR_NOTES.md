@@ -39,3 +39,12 @@ I checked every number in the draft against its chart and recalculated the deriv
 3. **Chart 4, the 4.9% Q3 rate and "FAR above most predictions"**: neither figure is on the chart. Check them against the BLS release and the consensus forecast.
 4. **Chart 1, 293 deals and a portfolio of more than $100bn**: these come from the source (DB/TME). The chart doesn't show them.
 5. **Style (not changed)**: the draft mixes straight (') and curly (’) apostrophes. "BILLION" and "FAR" are in capitals in headlines. "Data centre" is British spelling, while the chart says "data center". Pick one style for each.
+
+## French version
+
+`la_semaine_en_7_graphiques_14_decembre_2026_FR.docx` is a translation of the final copy, with all 14 corrections included. It keeps the original layout and images.
+
+- It follows French typography: a non-breaking space before `: ; ? ! %` and inside « », a thin space as the thousands separator (5 943), a comma as the decimal mark (4,9 %), and dates written as "14 décembre 2026". The spell-check language is set to French.
+- "GFC" is rendered as "la crise financière de 2008", and "Too big to fail" stays in English inside guillemets.
+- **The chart images are still in English.** They are third-party images, so their labels can't be translated in the document.
+- The four claims listed under "For you to confirm" apply to the French text too.
